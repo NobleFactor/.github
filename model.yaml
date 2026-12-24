@@ -173,6 +173,10 @@ labels:
         description: Further information is requested
         id: LA_kwDOVhE4vs8AAAADAz2OJg
         name: question
+      - color: B60205
+        description: The credentials check found something this repository's owner must fix
+        id: LA_kwDOVhE4vs8AAAADEcqv5g
+        name: token-alert
     NobleFactor/devlore-cli:
       - color: fbca04
         description: Business priority
@@ -198,6 +202,10 @@ labels:
         description: Further information is requested
         id: LA_kwDOQ6A7y88AAAACU8VxFw
         name: question
+      - color: B60205
+        description: The credentials check found something this repository's owner must fix
+        id: LA_kwDOQ6A7y88AAAADEdjHzA
+        name: token-alert
     NobleFactor/devlore-registry:
       - color: 0075ca
         description: Improvements or additions to documentation
@@ -219,6 +227,10 @@ labels:
         description: Further information is requested
         id: LA_kwDOQ4u_2M8AAAACUwlSvw
         name: question
+      - color: B60205
+        description: The credentials check found something this repository's owner must fix
+        id: LA_kwDOQ4u_2M8AAAADEdlK4A
+        name: token-alert
     NobleFactor/devlore.noblefactor.com:
       - color: 0075ca
         description: Improvements or additions to documentation
@@ -240,6 +252,39 @@ labels:
         description: Further information is requested
         id: LA_kwDOQ3_x_s8AAAACUp0AVA
         name: question
+      - color: B60205
+        description: The credentials check found something this repository's owner must fix
+        id: LA_kwDOQ3_x_s8AAAADEd5f8g
+        name: token-alert
+    NobleFactor/noblefactor:
+      - color: D4C5F9
+        description: Business strategy, marketing, funding
+        id: LA_kwDOQ3-3Js8AAAACX69Y_w
+        name: business
+      - color: 0075ca
+        description: Improvements or additions to documentation
+        id: LA_kwDOQ3-3Js8AAAACUprmDA
+        name: documentation
+      - color: a2eeef
+        description: New feature or request
+        id: LA_kwDOQ3-3Js8AAAACUprmEQ
+        name: enhancement
+      - color: 7057ff
+        description: Good for newcomers
+        id: LA_kwDOQ3-3Js8AAAACUprmEw
+        name: good first issue
+      - color: "008672"
+        description: Extra attention is needed
+        id: LA_kwDOQ3-3Js8AAAACUprmFw
+        name: help wanted
+      - color: d876e3
+        description: Further information is requested
+        id: LA_kwDOQ3-3Js8AAAACUprmHw
+        name: question
+      - color: B60205
+        description: The credentials check found something this repository's owner must fix
+        id: LA_kwDOQ3-3Js8AAAADKkVOTQ
+        name: token-alert
     NobleFactor/noblefactor-engprod:
       - color: fbca04
         description: Business priority
@@ -265,6 +310,10 @@ labels:
         description: Further information is requested
         id: LA_kwDOQ63LSc8AAAACVEHT8Q
         name: question
+      - color: B60205
+        description: The credentials check found something this repository's owner must fix
+        id: LA_kwDOQ63LSc8AAAADEgwcTQ
+        name: token-alert
   teams: {}
 projects:
   - copy_short_description: '{owner}''s Schedule project: its committed tasks and bugs'
@@ -601,6 +650,17 @@ teams:
       NobleFactor/.github: maintain
       NobleFactor/noblefactor-engprod: maintain
     slug: engprod
+  - description: 'Business: strategy, design, funding and roadmaps; owns noblefactor'
+    id: T_kwDOAD1Dfc4BRQHW
+    name: noblefactor
+    notification_setting: notifications_enabled
+    parent: null
+    privacy: closed
+    repositories:
+      - NobleFactor/noblefactor
+    roles:
+      NobleFactor/noblefactor: maintain
+    slug: noblefactor
   - description: ""
     id: MDQ6VGVhbTM3MTY5Nw==
     name: Owners
@@ -610,6 +670,11 @@ teams:
     repositories: []
     roles: {}
     slug: owners
+token:
+  kind: github-app
+  secrets:
+    NOBLEFACTOR_AUTOMATION_APP_ID: held
+    NOBLEFACTOR_AUTOMATION_APP_PRIVATE_KEY: held
 types:
   - color: yellow
     description: 'Level 2: planned work, a step in delivering a feature'
